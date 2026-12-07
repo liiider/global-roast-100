@@ -1,5 +1,16 @@
 [
   {
+    "roaster_name": "Market Lane",
+    "roaster_country": "Australia",
+    "name": "Santa Isabel",
+    "url": "https://marketlane.com.au/products/santa-isabel-filter-beans",
+    "image": "https://cdn.shopify.com/s/files/1/0439/7645/8397/files/2026-Santa-Isabel-Guatemala_FTR_1080x1280_4e7b1c79-8645-4e0a-afd7-701c56ac6c80.png?v=1794785819",
+    "price": "¥112",
+    "description": "Origin: Cobán, Guatemala Variety: Caturra Processing Method: Washed Producer: Va...",
+    "published_at": "2026-12-07T07:57:43+11:00",
+    "source_type": "api"
+  },
+  {
     "roaster_name": "Three Marks Coffee",
     "roaster_country": "Spain",
     "name": "Descubre más",
@@ -7,7 +18,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/image_20_2.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.652704",
+    "published_at": "2026-12-07T05:42:19.115101",
     "source_type": "browser"
   },
   {
@@ -18,7 +29,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/image_20_2.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.652635",
+    "published_at": "2026-12-07T05:42:19.115041",
     "source_type": "browser"
   },
   {
@@ -29,7 +40,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/Frontal.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.652532",
+    "published_at": "2026-12-07T05:42:19.114940",
     "source_type": "browser"
   },
   {
@@ -40,7 +51,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/FrontalView_ea2c4354-bb3e-4858-8601-a78100bcefed.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.652415",
+    "published_at": "2026-12-07T05:42:19.114815",
     "source_type": "browser"
   },
   {
@@ -51,7 +62,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/FrontalView_cba7d7eb-33aa-473a-a1d2-f36df5507689.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.652291",
+    "published_at": "2026-12-07T05:42:19.114702",
     "source_type": "browser"
   },
   {
@@ -62,7 +73,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/FrontalView_ebed8e75-d4b5-493d-bb2a-eedb4af2394a.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.652177",
+    "published_at": "2026-12-07T05:42:19.114585",
     "source_type": "browser"
   },
   {
@@ -73,7 +84,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/FrontalView_c44d1b21-6793-4258-b7be-b1054b2ff008.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.652050",
+    "published_at": "2026-12-07T05:42:19.114468",
     "source_type": "browser"
   },
   {
@@ -84,7 +95,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/vulcan_7df5cf5b-5de5-438f-a092-245a440f61db.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.651932",
+    "published_at": "2026-12-07T05:42:19.114348",
     "source_type": "browser"
   },
   {
@@ -95,7 +106,7 @@
     "image": "https://www.threemarkscoffee.com/cdn/shop/files/lerida.png",
     "price": "查看官网",
     "description": "Fresh from Three Marks Coffee",
-    "published_at": "2026-12-06T05:17:50.651798",
+    "published_at": "2026-12-07T05:42:19.114211",
     "source_type": "browser"
   },
   {
@@ -106,7 +117,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Kenya-2_250g_275x105mm_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.869089",
+    "published_at": "2026-12-07T05:41:01.856123",
     "source_type": "browser"
   },
   {
@@ -117,7 +128,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Colombia-Tabi-Natural_250g_275x105mm_front_transparent_1200.png",
     "price": "¥200",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.868732",
+    "published_at": "2026-12-07T05:41:01.855866",
     "source_type": "browser"
   },
   {
@@ -128,7 +139,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-Gesha-Village_250g_275x105mm_front_transparent_1200.png",
     "price": "¥169",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.868190",
+    "published_at": "2026-12-07T05:41:01.855502",
     "source_type": "browser"
   },
   {
@@ -139,7 +150,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Random-Tasting-Box-Label.png",
     "price": "¥269",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.867639",
+    "published_at": "2026-12-07T05:41:01.855131",
     "source_type": "browser"
   },
   {
@@ -150,7 +161,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Random-Tasting-Box-Label.png",
     "price": "¥269",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.867386",
+    "published_at": "2026-12-07T05:41:01.855002",
     "source_type": "browser"
   },
   {
@@ -161,7 +172,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Friedhats-Belend-label-1-bag.png",
     "price": "¥323",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.866605",
+    "published_at": "2026-12-07T05:41:01.854587",
     "source_type": "browser"
   },
   {
@@ -172,7 +183,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Friedhats-Belend-label-1-bag.png",
     "price": "¥323",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.866407",
+    "published_at": "2026-12-07T05:41:01.854451",
     "source_type": "browser"
   },
   {
@@ -183,7 +194,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Guatemala-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥107",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.865786",
+    "published_at": "2026-12-07T05:41:01.854040",
     "source_type": "browser"
   },
   {
@@ -194,7 +205,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-3_250g_275x105mm_front_transparent_1200.png",
     "price": "¥130",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.865419",
+    "published_at": "2026-12-07T05:41:01.853779",
     "source_type": "browser"
   },
   {
@@ -205,7 +216,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Colombia-3_250g_275x105mm_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.865054",
+    "published_at": "2026-12-07T05:41:01.853531",
     "source_type": "browser"
   },
   {
@@ -216,7 +227,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-4_250g_275x105mm_front_transparent_1200.png",
     "price": "¥146",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.864700",
+    "published_at": "2026-12-07T05:41:01.853281",
     "source_type": "browser"
   },
   {
@@ -227,7 +238,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Colombia-La-Maria-Gesha-Natural_250g_275x105mm_front_transparent_1200.png",
     "price": "¥169",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.864339",
+    "published_at": "2026-12-07T05:41:01.852890",
     "source_type": "browser"
   },
   {
@@ -238,7 +249,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Colombia-Aristobulo-Rayo-Gesha_250g_275x105mm_front_transparent_1200.png",
     "price": "¥169",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.863959",
+    "published_at": "2026-12-07T05:41:01.852642",
     "source_type": "browser"
   },
   {
@@ -249,7 +260,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-2_250g_275x105mm_front_transparent_1200.png",
     "price": "¥138",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.863599",
+    "published_at": "2026-12-07T05:41:01.852355",
     "source_type": "browser"
   },
   {
@@ -260,7 +271,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Colombia-2_250g_275x105mm_front_transparent_1200.png",
     "price": "¥161",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.863232",
+    "published_at": "2026-12-07T05:41:01.852106",
     "source_type": "browser"
   },
   {
@@ -269,9 +280,9 @@
     "name": "Guatemala Fredy Orantes Sidra Natural",
     "url": "https://friedhats.com/products/guatemala-fredy-orantes-sidra-natural",
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Guatemala-2_250g_275x105mm_front_transparent_1200.png",
-    "price": "¥130",
+    "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.862843",
+    "published_at": "2026-12-07T05:41:01.851844",
     "source_type": "browser"
   },
   {
@@ -282,7 +293,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Panama-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥177",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.862451",
+    "published_at": "2026-12-07T05:41:01.851594",
     "source_type": "browser"
   },
   {
@@ -293,7 +304,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Colombia-La-Maria-Gesha-Anaerobic-Natural_250g_275x105mm_front_transparent_1200.png",
     "price": "¥169",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.862074",
+    "published_at": "2026-12-07T05:41:01.851343",
     "source_type": "browser"
   },
   {
@@ -304,7 +315,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/El-Salvador-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.861713",
+    "published_at": "2026-12-07T05:41:01.851091",
     "source_type": "browser"
   },
   {
@@ -315,7 +326,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/El-Salvador-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.861519",
+    "published_at": "2026-12-07T05:41:01.850952",
     "source_type": "browser"
   },
   {
@@ -326,7 +337,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-Special-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥246",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.860924",
+    "published_at": "2026-12-07T05:41:01.850532",
     "source_type": "browser"
   },
   {
@@ -337,7 +348,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-Special-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥246",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.860723",
+    "published_at": "2026-12-07T05:41:01.850394",
     "source_type": "browser"
   },
   {
@@ -348,7 +359,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/No-Caf-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.860121",
+    "published_at": "2026-12-07T05:41:01.849978",
     "source_type": "browser"
   },
   {
@@ -359,7 +370,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/No-Caf-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.859918",
+    "published_at": "2026-12-07T05:41:01.849828",
     "source_type": "browser"
   },
   {
@@ -370,7 +381,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Kenya-1_250g_275x105mm_front_transparent_1200.png",
     "price": "¥115",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.859314",
+    "published_at": "2026-12-07T05:41:01.849407",
     "source_type": "browser"
   },
   {
@@ -381,7 +392,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-1_250g_275x105mm_2_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.858917",
+    "published_at": "2026-12-07T05:41:01.849128",
     "source_type": "browser"
   },
   {
@@ -392,7 +403,7 @@
     "image": "https://cdn.shopify.com/s/files/1/0015/3265/7724/files/Ethiopia-1_250g_275x105mm_2_front_transparent_1200.png",
     "price": "¥123",
     "description": "Fresh from Friedhats",
-    "published_at": "2026-12-06T05:16:34.858674",
+    "published_at": "2026-12-07T05:41:01.848938",
     "source_type": "browser"
   },
   {
@@ -961,7 +972,7 @@
     "roaster_country": "Australia",
     "name": "Santa Lucia Yellow Pacamara, Honduras",
     "url": "https://sevenseeds.com.au/products/santa-lucia-yellow-pac-honduras-2026",
-    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/santa-lucia-yellow-pacamara-honduras-3744684.png?v=1796239168",
+    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/SantaLuciaYellowPacDEC26_Bag2_png.jpg?v=1796605445",
     "price": "¥183",
     "description": "风味: Tropical &amp; Refreshing  WITH NOTES OF  Guava, Granita, Gr",
     "published_at": "2026-12-02T15:14:23+11:00",
@@ -1137,7 +1148,7 @@
     "roaster_country": "Australia",
     "name": "Christmas Cake Espresso Blend",
     "url": "https://sevenseeds.com.au/products/christmas-cake-espresso-blend2026",
-    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/christmas-cake-espresso-blend-3120973.png?v=1796156287",
+    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/Xmascakebag2_png.jpg?v=1796606236",
     "price": "¥136",
     "description": "Christmas Cake Espresso Blend     50% Mustefa Abalulessa, Ethiopia   ORIGIN:  Ag...",
     "published_at": "2026-12-01T07:36:14+11:00",
@@ -2314,7 +2325,7 @@
     "roaster_country": "Australia",
     "name": "Asman Arianto, Indonesia",
     "url": "https://sevenseeds.com.au/products/asman-arianto-2026",
-    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/asman-arianto-indonesia-7330106.png?v=1794996367",
+    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/AsmanArianto2026Bag2_png.jpg?v=1796605632",
     "price": "¥126",
     "description": "风味: Plump &amp; Refreshing  WITH NOTES OF  Berry Jelly, Stone Fr",
     "published_at": "2026-11-18T14:50:13+11:00",
@@ -2710,7 +2721,7 @@
     "roaster_country": "Australia",
     "name": "El Limoncillo Ethiosar, Nicaragua",
     "url": "https://sevenseeds.com.au/products/el-limoncillo-ethiosar-nicaragua-2026",
-    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/el-limoncillo-ethiosar-nicaragua-6156055.png?v=1794416287",
+    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/Ethiosar2026Bag2_png.jpg?v=1796605883",
     "price": "¥112",
     "description": "风味: Smooth &amp; Balanced  WITH NOTES OF  Cherry, Donut, Dried A",
     "published_at": "2026-11-11T15:20:43+11:00",
@@ -3055,17 +3066,6 @@
     "price": "¥259",
     "description": "Finca La Chorrera is a 3.5-hectare farm in Huila, managed by third-generation pr...",
     "published_at": "2026-11-06T14:10:54-05:00",
-    "source_type": "api"
-  },
-  {
-    "roaster_name": "Market Lane",
-    "roaster_country": "Australia",
-    "name": "Guacamaya",
-    "url": "https://marketlane.com.au/products/guacamaya",
-    "image": "https://cdn.shopify.com/s/files/1/0439/7645/8397/files/2026-Guacamaya-Guatemala_FTR_1080x1280_ca27103d-09ed-4ab5-9c69-ae9a68e3462c.png?v=1792973451",
-    "price": "¥112",
-    "description": "Origin: Huehuetenango, Guatemala    Variety: Caturra   Processing Method: Washed...",
-    "published_at": "2026-11-06T12:46:38+11:00",
     "source_type": "api"
   },
   {
@@ -3733,7 +3733,7 @@
     "roaster_country": "Australia",
     "name": "Mustefa Abalulessa, Ethiopia",
     "url": "https://sevenseeds.com.au/products/mustefa-abalulessa-ethiopia-2026",
-    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/mustefa-abalulessa-ethiopia-9166431.png?v=1793256247",
+    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/Mustefa2026Bag2_png.jpg?v=1796605826",
     "price": "¥117",
     "description": "风味: Juicy &amp; Sweet  WITH NOTES OF  Black tea, Lemonade, Toffe",
     "published_at": "2026-10-29T08:42:57+11:00",
@@ -4173,7 +4173,7 @@
     "roaster_country": "Australia",
     "name": "Bekele Belaycho, Ethiopia",
     "url": "https://sevenseeds.com.au/products/bekele-belaycho-ethiopia-2026",
-    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/bekele-belaycho-ethiopia-4329768.png?v=1792676228",
+    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/Bekele2026Bag2_png.jpg?v=1796605752",
     "price": "¥136",
     "description": "风味: Vibrant &amp; Approachable  WITH NOTES OF  Crème Brûlée, Man",
     "published_at": "2026-10-22T07:44:40+11:00",
@@ -4184,7 +4184,7 @@
     "roaster_country": "Australia",
     "name": "Basha Bekele, Ethiopia",
     "url": "https://sevenseeds.com.au/products/basha-bekele-ethiopia-2026",
-    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/basha-bekele-ethiopia-2280968.png?v=1792676228",
+    "image": "https://cdn.shopify.com/s/files/1/0168/5442/files/Basha2026Bag2_png.jpg?v=1796605716",
     "price": "¥150",
     "description": "风味: Sweet &amp; Sophisticated  WITH NOTES OF  Strawberry Jam, Ch",
     "published_at": "2026-10-22T07:44:23+11:00",
@@ -5222,61 +5222,6 @@
     "price": "¥100",
     "description": "Brew up some magic this preview of our fall season favorite, Apple Cider Alchemy...",
     "published_at": "2026-10-08T08:18:50-04:00",
-    "source_type": "api"
-  },
-  {
-    "roaster_name": "Sey Coffee",
-    "roaster_country": "USA",
-    "name": "2026 Yana Milena Quintero; Lote 1 - Colombia",
-    "url": "https://www.seycoffee.com/products/2026-yana-milena-quintero-lote-1-colombia",
-    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026YanaMilenaQuintero_Lote1-Colombia.png?v=1791413315",
-    "price": "¥185",
-    "description": "This is a new selection continuing our exploration of Santa María, Huila. Yana h...",
-    "published_at": "2026-10-07T22:24:16-04:00",
-    "source_type": "api"
-  },
-  {
-    "roaster_name": "Sey Coffee",
-    "roaster_country": "USA",
-    "name": "2026 Kedida Gubata - Ethiopia",
-    "url": "https://www.seycoffee.com/products/2026-kedida-gubata-ethiopia",
-    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026KedidaGubata-Ethiopia_a39e487a-cf4f-49ef-bde1-5cf299e591a3.png?v=1791413079",
-    "price": "¥180",
-    "description": "Kedida Gubata is a new high-elevation separation from our export partners at SNA...",
-    "published_at": "2026-10-07T22:24:15-04:00",
-    "source_type": "api"
-  },
-  {
-    "roaster_name": "Proud Mary USA",
-    "roaster_country": "USA",
-    "name": "BURUNDI | Incuti R | Bourbon | Washed",
-    "url": "https://proudmarycoffee.com/products/burundi-incuti-r-bourbon-washed",
-    "image": "https://cdn.shopify.com/s/files/1/1939/4095/files/BUR_Incuti_R_2025_Bourbon_Washed.png?v=1791402359",
-    "price": "¥180",
-    "description": "Burundi might be one of Africa’s smallest coffee-producing countries, but its co...",
-    "published_at": "2026-10-07T12:05:09-07:00",
-    "source_type": "api"
-  },
-  {
-    "roaster_name": "Right Side Coffee",
-    "roaster_country": "Spain",
-    "name": "Farid Keno Natural Espresso",
-    "url": "https://www.rightsidecoffee.com/products/farid-keno-natural",
-    "image": "https://cdn.shopify.com/s/files/1/0858/2801/0328/files/farid_keno_1.png?v=1791367631",
-    "price": "¥103",
-    "description": "Primer año trabajando con Farid Keno desde Jimma, con este lote de variedades JA...",
-    "published_at": "2026-10-07T11:11:37+02:00",
-    "source_type": "api"
-  },
-  {
-    "roaster_name": "Koppi",
-    "roaster_country": "Sweden",
-    "name": "Colombia - Finca El Porvenir \"Caturra\" 250g",
-    "url": "https://www.koppi.se/products/colombia-finca-el-porvenir-250g",
-    "image": "https://cdn.shopify.com/s/files/1/0690/8225/1531/files/Colombia-FincaElPorvenirCaturra_ef9ebc79-b5e1-4435-ae88-dda10991dcd5.jpg?v=1745480834",
-    "price": "¥158",
-    "description": "风味: Dark Chocolate, Caramel, Berries",
-    "published_at": "2026-10-07T09:22:20+02:00",
     "source_type": "api"
   }
 ]
